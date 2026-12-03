@@ -1,0 +1,34 @@
+{
+  "_comment": "Generated with Node.js crypto mirroring github.com/WhatsApp/WhatsApp-Flows-Tools examples/endpoint/nodejs/basic. Test-only key material.",
+  "private_key": "-----BEGIN RSA PRIVATE KEY-----\nProc-Type: 4,ENCRYPTED\nDEK-Info: DES-EDE3-CBC,0C8FDA106F245869\n\nR7o1HkmdrQVSHkDJPeW+UBj3Nc+jPChJyVpZY+DxXtc52MktHv4oZwrHuzlbvQLm\n9J0y7/Yom9HafD8Xzm1aqQz+hNa/6fuC9O0g0zDoFXrbHuIveQld+DzMncbKOZNd\n6pge5YOhVzBQRhaBhOmv6HvuIHP5awBDE1uuEavKk1jNY+9oTueDoiMpZCo8dTiX\nfwcNVMQ12XJvp2kKPkJRKAkSdcMcSISmGTW7xk3uUy6yVUPHb0j7uIJV3iX+D402\nlqvyoj3b7l3MP8oa9u8PoBeuXQMVcoSugsROrDWF/G1Iix6wFAA1Tuq41L8xIJ2p\nbjgu1yKAKp+twwX/0X68Mx4wHUdm3iDOLXAb/KLEj7H8+NgyvyEhNV64aX2LVx7T\nYenUmvlZ9DSZ3ZDzCT4+bPA6RYoIUbkIZGi+rJ4m/C779iZAk+02P2bp0iCBBQ9i\n/HDNa+ydSbQL9P/WxetsspGkaVLMCRMrYlKv8lTY1SgyThil68JEVIsuvG49YRqj\nIqbf30zeeegyeoSaEkl5cE3kHfVKId9DvfHD689J/Is/+xSPFvyw7zUXnTGUM6XO\n8SeoZbp8iUODp55VSt5BYua1ogBnQr6K9U0ZbSDLWq8EeU4piNnK44LjoqqED32Y\nUyaT8eHKgbYOyqZOV6nqilP8/4UiTf2Y44lYb+sKuGsWIcShv5Ortt7GkVJBJiuL\nKsXwnGCAT4SNbPXjwRLROl7rzVfeTXiU0zCv2GewuJSUF1QaoV2i6ILwB4oWUhsQ\nqku2KiE54vM80D4Np5jxePjnZ6wFargLa20y31vGE4t+/TF8LPcL3WjFG/Aw5wrj\ni2z5bKpAeRE+obnngGRSHnDi5bXfl58meFfQ9P4qQNrYGY//wE6gv1Hyn19S5SUI\nzH1Rafn1+2vBQw6jlR+I0w7mkUGuWbm9H7/2gP3x2Pu7MDSj4c07YohsNenG9jxU\nkPGhqzbbqD6DwWl6FBLEn2mWg1mKhpeQcZ2eceLIE5kRpztXGLCvwExDDv6nMTQQ\nGoUSAdeWp0L/wv/0sE29cJbJ5bc1GTfAdosvtqMs1kH9jD5yL/JKZOndcJ4xAFs+\nWKFczs8vD2fD8HIq15yFtM7qPqTJTWaapPD7u60K/YqItolb6Yz8fqs4+hVHM8PI\ni1pmDkXOHGZBSsgzj+zn2/874kxxyECv1SrZpWTMIRCDY9M7NbSwcEvZttTQEkOS\n+Dr8P9JL3TLq8Yo3fjXrUkiBu+zLZ0bqyxnBuAHwI1ZCooJXGtwheoS/dkIukgnZ\n53KORoBcFYiopodQCJGh/CVIugdkiisNoTOSlkWD2y4p8jp6VBuKy6ZWa48+cQfl\nbnEeS1bDhG3JGnhk5lV+SLqqwX96e4FMVWcY6v27b4P3plodPG6sAyQUnt5025S5\nO+V17sZ7bBP6+Zh3pyCiP1IJPHErkGXy4DcSE9TWC39yXdwk8ikwuH94MBgTh+r6\nf/omeMPwvwB139qefbHWLLAgnT4mJG7unWMdO+5ATnOX+j9wDVg4no83ehJccbQO\nxNcrV2h0Li8oni6OiH1Ujbr6VFiu8RobEiiFi8bx0p0DyPiWQd2AJQ==\n-----END RSA PRIVATE KEY-----\n",
+  "passphrase": "fixture-passphrase",
+  "public_key": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmp8w+fuSA0haDkfr4ttH\n44bschdwH4d2Xgk8NahynkvO2Wx3LAIiLtockVgeXPd6J5tpxkhlySDgz+wSoOyG\nkrUNkcz9pk0ViOz05zW2ywJ6wVGigF6pUWOrJuQGg3lhTyJWlm0rvW6VTYHqwxdz\nz9NXuXMCiSVJUSu6lbvK2DCQ89X0hAaAkg+lbnF0RPsuOxHKfN+EYr7xiglk09qu\nxRXEnYxVCdkZVxMdGEq1v7Diz+PKXrvnxoVPD1Bd17xU+vSlpgbutBK9mcoLzeh8\n2CDuWVhz2Fvyz/AcsUo5sVXh5j4GB0OvrWK95SC8SUVFl8YSWx6xD9uboWKRY3uL\n7QIDAQAB\n-----END PUBLIC KEY-----\n",
+  "raw_body": "{\"encrypted_flow_data\":\"C7OHJ09u6Kz3nPJNM3ERcmr7etFncjpw0a2QpZGwMub6FIuV9UEkXzt1kUIiVrMCbigJ2T6US628qyOYyzA1eKSrXROB+TgMRCYog8KqAgNgGeYdHoQ8IbDU0mBFkImZeIJPZ4icTVQRky35TB8ehyg+7CySvWR73zoHcjXLFDOOga/6kFBZnAZb7cPrq2B2lqyg\",\"encrypted_aes_key\":\"UJyyNAdbTkbSPixje4mpOxlphxUCUDSAyXUSSPIdGSCpwhC+LpvjURhFZv3glWf612CKd60tN/xF99m763owy6T5Sesioz430p0jYFtsrO5TzduqQSekXbFCatp8j7dJNxIlbUZssQ7on4jzeCXTc+x+/TQNzjFDrF1ja5+/WpsrZ2ZzwjxDR6GVkUfTGDGydhx5AOVDgrk+ZxOqAt9Iof4uNRPmBRC/CfNfZTSteozsytBsxZBtrVEyBSiCd7ldfwre+AVH3/rvkkEypUehHc0gQjcKeV/Hv/5eZzp8KJPuPA/ErLbipevrn5UfFgiHKrLFzo7mHXZHJ1JwUcdN6Q==\",\"initial_vector\":\"nJmtt13IxfwynSX4xv/xjw==\"}",
+  "expected_payload": {
+    "version": "3.0",
+    "action": "data_exchange",
+    "screen": "WELCOME",
+    "data": {
+      "branch": "3",
+      "note": "Café ☕"
+    },
+    "flow_token": "fixture-token"
+  },
+  "response": {
+    "screen": "SERVICE",
+    "data": {
+      "services": [
+        {
+          "id": "1",
+          "title": "Deep tissue — 60 min"
+        }
+      ],
+      "url": "https://example.com/a/b"
+    }
+  },
+  "expected_encrypted_response": "lHCpJUbJCEVsZLHBj1xsmEvvfRdFR1kdvk7SahBYCWVbGJYlmNKfxXIZiIOfsYaRCM3OEvIpGSOlEj05h6R7y+fng6so+Irfk/r4prVqnznafMT53mODO22TBUA30bT5XC5XpKAyp13PBaweektLd/vB6gZZIZE1M8KnAz6t9O0OihkUTu8=",
+  "expired_message": "The message is no longer available",
+  "expected_encrypted_expired_response": "lHC/NEbDH3QjLfSw8CxuuW2KMl4UUFkOukyBYhJFAzdBHpsnjoKF/39aiIvc6cjFCJy694md5yWzQROCTBTpWyul",
+  "app_secret": "fixture-app-secret",
+  "signature": "sha256=83b53a645a961b86e2681dbc8d0c0b7a95cf14a62f885012b8fa6212cd5db1e5"
+}
