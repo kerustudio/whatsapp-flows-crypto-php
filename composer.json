@@ -64,6 +64,11 @@
             "@test:unit"
         ]
     },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.x-dev"
+        }
+    },
     "config": {
         "sort-packages": true,
         "preferred-install": "dist",
