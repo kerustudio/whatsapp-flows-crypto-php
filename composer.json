@@ -1,0 +1,76 @@
+{
+    "name": "kerustudio/whatsapp-flows-crypto-php",
+    "description": "Framework-agnostic encryption, decryption and request signature verification for WhatsApp Flows data endpoints.",
+    "keywords": [
+        "whatsapp",
+        "whatsapp-flows",
+        "meta",
+        "encryption",
+        "aes-gcm",
+        "rsa-oaep",
+        "webhook-signature"
+    ],
+    "homepage": "https://github.com/kerustudio/whatsapp-flows-crypto-php",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Keru Studios",
+            "homepage": "https://github.com/kerustudio"
+        },
+        {
+            "name": "Derrick Obedgiu",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/kerustudio/whatsapp-flows-crypto-php/issues",
+        "source": "https://github.com/kerustudio/whatsapp-flows-crypto-php",
+        "security": "https://github.com/kerustudio/whatsapp-flows-crypto-php/security/advisories/new"
+    },
+    "require": {
+        "php": "^8.2",
+        "ext-json": "*",
+        "ext-openssl": "*",
+        "phpseclib/phpseclib": "^3.0.43"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "pestphp/pest": "^3.8|^4.0",
+        "phpstan/phpstan": "^2.1",
+        "phpstan/phpstan-strict-rules": "^2.0",
+        "rector/rector": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "KeruStudio\\WhatsAppFlowsCrypto\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "KeruStudio\\WhatsAppFlowsCrypto\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "lint": "pint",
+        "refactor": "rector",
+        "test:lint": "pint --test",
+        "test:refactor": "rector --dry-run",
+        "test:types": "phpstan analyse --ansi --memory-limit=512M",
+        "test:unit": "pest --colors=always",
+        "test": [
+            "@test:lint",
+            "@test:refactor",
+            "@test:types",
+            "@test:unit"
+        ]
+    },
+    "config": {
+        "sort-packages": true,
+        "preferred-install": "dist",
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
