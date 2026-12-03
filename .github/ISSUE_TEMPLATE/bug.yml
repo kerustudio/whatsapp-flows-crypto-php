@@ -1,0 +1,60 @@
+name: Bug Report
+description: Report a bug in the package
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem. Never paste private keys, passphrases, app secrets or real flow data.
+        Security issues belong in a [private security advisory](https://github.com/kerustudio/whatsapp-flows-crypto-php/security/advisories/new), not here.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect to happen instead?
+      placeholder: Decrypting a request throws DecryptionFailed although the key is correct.
+    validations:
+      required: true
+  - type: textarea
+    id: how-to-reproduce
+    attributes:
+      label: How to reproduce the bug
+      description: Reliable steps or a minimal code sample, with the exception message and stack trace if any.
+      render: php
+    validations:
+      required: true
+  - type: input
+    id: package-version
+    attributes:
+      label: Package version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: php-version
+    attributes:
+      label: PHP version
+      placeholder: 8.4.1
+    validations:
+      required: true
+  - type: input
+    id: openssl-version
+    attributes:
+      label: OpenSSL version
+      description: The output of `php -r "echo OPENSSL_VERSION_TEXT;"`
+      placeholder: OpenSSL 3.0.13 30 Jan 2024
+  - type: dropdown
+    id: operating-systems
+    attributes:
+      label: Which operating systems does this happen on?
+      multiple: true
+      options:
+        - Linux
+        - macOS
+        - Windows
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything else that might be relevant.
