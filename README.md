@@ -13,6 +13,8 @@ Framework-agnostic PHP library for the cryptography of a [WhatsApp Flows data en
 - map every failure to the HTTP status code WhatsApp expects,
 - simulate the WhatsApp client in your tests.
 
+> An open-source community package by [Keru Studios](https://github.com/kerustudio), built for Meta's official WhatsApp Flows.
+
 It does not build, publish or send flows. Using Laravel? See [`kerustudio/laravel-whatsapp-flows-crypto`](https://github.com/kerustudio/laravel-whatsapp-flows-crypto).
 
 ## Installation
@@ -146,3 +148,7 @@ Maintained by [Keru Studios](https://github.com/kerustudio).
 ## License
 
 The MIT License (MIT). See [LICENSE](LICENSE).
+
+## Disclaimer
+
+This is a community package, maintained by Keru Studios. It is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc. WhatsApp and Meta are trademarks of Meta Platforms, Inc.
